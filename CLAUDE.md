@@ -26,6 +26,8 @@ home screen; it works offline.
   describe, formulas, calculations, conditions). The app splits each topic into **Definitions** and
   **Standard answers & formulas** using it (Umar asked for this on 2026-11-20). Always set it on new
   cards. The Chem 9701 · All Definitions deck is kept as its own deck and isn't split.
+- `kind: "circle"` puts a card in a third part, **Circle link (shadow)** (SHM as the shadow of circular
+  motion). Used for the Oscillations reference-circle cards `phy-0113`–`phy-0120` (Umar asked 2026-12-09).
 - When Umar asks for Chemistry topic cards (e.g. Equilibria), include that topic's definitions as
   `"kind": "definition"` cards in `chemistry.json` too, even if they repeat cards in the All Definitions
   deck. He wants them in both places (2026-11-20).
@@ -37,7 +39,7 @@ home screen; it works offline.
 - Never reuse a deleted card's id. Retired so far (starter cards Umar asked to remove on 2026-10-20):
   `phy-0001`–`phy-0012`, `che-0001`–`che-0012`, `bio-0001`–`bio-0010`. Always number from the
   highest id currently in the deck file (as of 2026-10-20 Biology runs `bio-0011`–`bio-0117`;
-  as of 2026-11-13 Chemistry runs `che-0013`–`che-0103`; as of 2026-11-20 Physics runs `phy-0013`–`phy-0112`).
+  as of 2026-11-13 Chemistry runs `che-0013`–`che-0103`; as of 2026-12-09 Physics runs `phy-0013`–`phy-0120`).
 - Umar wants to make his own cards or ask for specific ones: don't add cards he hasn't asked for.
 - Text supports `**key words**` (shown highlighted, like mark-scheme key words), line breaks (`\n`),
   maths with KaTeX between `$...$` (inline) or `$$...$$` (own line), and chemistry with mhchem
