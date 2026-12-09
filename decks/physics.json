@@ -700,6 +700,62 @@
       "kind": "general",
       "front": "Give examples of resonance being useful and being a problem.\n\n4 points · 17.3",
       "back": "**Useful** (any two):\n1. **Tuning a radio**: the circuit resonates at the station's frequency.\n2. **Microwave oven**: microwaves make water molecules resonate, heating the food.\n3. **Musical instruments**: air columns or strings resonate to make loud notes.\n4. **MRI scanners**: nuclei resonate in a magnetic field.\n\n**A problem** (any two):\n1. **Bridges** and **buildings** can be shaken apart by wind, footsteps or earthquakes.\n2. **Vehicle parts** or **machinery** vibrate violently at certain engine speeds.\n\nFix for the problems: **increase the damping** (dampers, shock absorbers) or **change the natural frequency** (stiffness or mass)."
+    },
+    {
+      "id": "phy-0113",
+      "topic": "Oscillations",
+      "kind": "circle",
+      "front": "Explain why the shadow of a peg on a rotating turntable moves with SHM.\n\n3 points · 17.1",
+      "back": "1. The peg moves in a circle at constant $\\omega$, so it has **centripetal acceleration** $\\omega^2r$ **towards the centre** O.\n2. The shadow only shows motion **parallel to the screen**: displacement $x=r\\cos\\theta$, and the **component** of acceleration parallel to the screen is $\\omega^2r\\cos\\theta$, **towards the centre line**.\n3. So $a=-\\omega^2r\\cos\\theta=-\\omega^2x$. $\\omega$ is **constant**, so $a\\propto x$ and **opposite** to $x$: **SHM**.\n\nHook: SHM is circular motion seen **side-on**.\nTrap: the component along the light beam ($\\omega^2r\\sin\\theta$) doesn't move the shadow, so ignore it."
+    },
+    {
+      "id": "phy-0114",
+      "topic": "Oscillations",
+      "kind": "circle",
+      "front": "Reference circle: how do the circle's quantities match the shadow's SHM?\n\n6 points · 17.1",
+      "back": "1. **Radius** $r$ = **amplitude** $x_0$\n2. **Time for one turn** = **period** $T$\n3. **Angular speed** of the peg = **angular frequency** $\\omega$ of the shadow\n4. **Peg's speed** $\\omega r$ = shadow's **maximum speed** $v_0=\\omega x_0$ (at C)\n5. **Centripetal acceleration** $\\omega^2r$ = shadow's **maximum acceleration** $\\omega^2x_0$ (at the ends)\n6. **Angle of the peg** = **phase**; angle between two pegs = **phase difference**\n\nExample: 45 rev/min, $r=12.0$ cm: $T=60/45=1.33$ s, $\\omega=4.71\\ \\text{rad s}^{-1}$, $v_0=0.565\\ \\text{m s}^{-1}$, $a_{\\max}=2.66\\ \\text{m s}^{-2}$.\nTrap: convert cm to **m** before $\\omega x_0$ or $\\omega^2x_0$."
+    },
+    {
+      "id": "phy-0115",
+      "topic": "Oscillations",
+      "kind": "circle",
+      "front": "Resolve the peg's velocity. Which part is the shadow's velocity, and why does it use sin?\n\n5 points · 17.1",
+      "back": "1. Velocity is $\\omega r$ along the **tangent**, at **90° to the radius**.\n2. The radius is at $\\theta$ to the **horizontal**, so the velocity is at $\\theta$ to the **vertical**.\n3. **Sideways** part (parallel to screen): $\\omega r\\sin\\theta$. This is the **shadow's velocity**:\n$$v=-\\omega r\\sin\\theta$$\n4. **Along the light**: $\\omega r\\cos\\theta$. The shadow can't see it.\n5. Peg at the **sides**: shadow at an **end**, $v=0$. Peg at **top/bottom**: shadow at **C**, $v=\\omega r=v_0$ (max).\n\nHook: turn a set square 90°: θ from the horizontal becomes θ from the vertical.\nTrap: velocity gets **sin** (sideways side is **opposite** θ); acceleration gets **cos**."
+    },
+    {
+      "id": "phy-0116",
+      "topic": "Oscillations",
+      "kind": "circle",
+      "front": "Resolve the peg's acceleration. Which part is the shadow's acceleration?\n\n5 points · 17.1",
+      "back": "1. Acceleration is $\\omega^2r$ along the radius, **towards O**.\n2. Line PO makes angle $\\theta$ with the horizontal at P as well (**alternate / Z angles**).\n3. **Sideways** part: $\\omega^2r\\cos\\theta$, towards the centre line. This is the **shadow's acceleration**:\n$$a=-\\omega^2r\\cos\\theta=-\\omega^2x$$\n4. **Along the light**: $\\omega^2r\\sin\\theta$. Ignored.\n5. Peg at the **sides**: $a_{\\max}=\\omega^2r$ (shadow at an end). Peg at **top/bottom**: $a=0$ (shadow at C).\n\nTrap: centripetal **acceleration** is $\\omega^2r$; centripetal **force** is $m\\omega^2r$.\nTrap: $x$ is measured **from C**, so $a$ and $x$ always have **opposite** signs. $v$ and $a$ can point the same way (when speeding up towards C)."
+    },
+    {
+      "id": "phy-0117",
+      "topic": "Oscillations",
+      "kind": "circle",
+      "front": "Use the reference circle to derive $v=\\pm\\omega\\sqrt{x_0^2-x^2}$. Why the $\\pm$?\n\nDerivation · 17.1",
+      "back": "$$v=\\omega r\\sin\\theta\\qquad x=r\\cos\\theta$$\n1. Swap $\\sin\\theta$ for $x$ using $\\sin^2\\theta+\\cos^2\\theta=1$:\n$$\\sin\\theta=\\dfrac{\\sqrt{r^2-x^2}}{r}$$\n2. So $v=\\omega\\sqrt{r^2-x^2}$, and $r=x_0$:\n$$v=\\pm\\,\\omega\\sqrt{x_0^2-x^2}$$\n3. **Why $\\pm$**: for each shadow position there are **two** peg positions (top half and bottom half) moving **opposite ways**.\n\nCheck: $x=0$ gives $v_0=\\omega x_0$; $x=\\pm x_0$ gives $v=0$."
+    },
+    {
+      "id": "phy-0118",
+      "topic": "Oscillations",
+      "kind": "circle",
+      "front": "θ and ωt: how do you write the shadow's $x$, $v$ and $a$ for any starting point?\n\nFormula · 17.1",
+      "back": "1. $\\theta$ = **where the peg is** (angle from the horizontal); $\\omega t$ = **how far it has turned** since $t=0$:\n$$\\theta=\\theta_0+\\omega t$$\n2. General form:\n$$x=x_0\\cos(\\omega t+\\theta_0)$$\n$$v=-\\omega x_0\\sin(\\omega t+\\theta_0)$$\n$$a=-\\omega^2x_0\\cos(\\omega t+\\theta_0)$$\n3. **Right end**: $\\theta_0=0$, so $x=x_0\\cos\\omega t$, $v=-v_0\\sin\\omega t$\n4. **C, moving right**: $\\theta_0=-\\pi/2$, so $x=x_0\\sin\\omega t$, $v=v_0\\cos\\omega t$ (data booklet form)\n5. **Left end**: $\\theta_0=\\pi$, so $x=-x_0\\cos\\omega t$\n6. **C, moving left**: $\\theta_0=+\\pi/2$, so $x=-x_0\\sin\\omega t$\n\nTrap: $\\theta_0$ in **radians**. At the extreme, the peg is **on** the horizontal: $\\theta=0$, not 90°.\nTrap: peg **above** the horizontal: $+\\theta_0$; **below**: $-\\theta_0$."
+    },
+    {
+      "id": "phy-0119",
+      "topic": "Oscillations",
+      "kind": "circle",
+      "front": "How do you find the time to move between two positions in SHM?\n\nFormula · 17.1",
+      "back": "$$t=\\dfrac{\\Delta\\theta}{\\omega}=\\dfrac{\\Delta\\theta}{2\\pi}\\times T$$\n$\\Delta\\theta$: angle the peg turns (**radians**).\n1. From **C** to $x$:\n$$t=\\dfrac{1}{\\omega}\\sin^{-1}\\dfrac{x}{x_0}$$\n2. From an **end** to $x$:\n$$t=\\dfrac{1}{\\omega}\\cos^{-1}\\dfrac{x}{x_0}$$\n3. Any $x_1$ to $x_2$ with no turning back: **difference** of the two $\\sin^{-1}$ values ÷ $\\omega$ (use **signed** $x$). Passes an end? **Split** the trip.\n\nExample: $x_0=12$ cm, $\\omega=4.71\\ \\text{rad s}^{-1}$. C to 6 cm: $\\tfrac{\\pi/6}{4.71}=0.111$ s. End to 6 cm: $\\tfrac{\\pi/3}{4.71}=0.222$ s.\nTrap: halfway in **distance** is not halfway in **time** (slow near the ends)."
+    },
+    {
+      "id": "phy-0120",
+      "topic": "Oscillations",
+      "kind": "circle",
+      "front": "Circular motion formulas behind the reference circle. Which 3 do you learn, and how do you get the rest?\n\nFormula · 17.1",
+      "back": "**Learn 3 roots** (none are on the formula sheet):\n$$\\omega=\\dfrac{2\\pi}{T}\\qquad v=\\omega r\\qquad a=\\dfrac{v^2}{r}$$\n**Build the rest:**\n1. $T=\\dfrac{2\\pi r}{v}$ (circumference ÷ speed)\n2. $a=\\omega^2r$ (put $v=\\omega r$ into $a=v^2/r$)\n3. $T=2\\pi\\sqrt{r/a}$ (rearrange $a=\\omega^2r$)\n4. $F=mr\\omega^2=\\dfrac{mv^2}{r}$ (add $F=ma$)\n5. $N$ rev per minute: $T=\\dfrac{60}{N}$\n\nExample: 45 rev/min: $T=1.33$ s; $r=0.120$ m: $v=2\\pi(0.120)/1.33=0.565\\ \\text{m s}^{-1}$.\nHook: like chess, learn the core moves and combine them."
     }
   ]
 }

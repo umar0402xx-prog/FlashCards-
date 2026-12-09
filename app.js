@@ -3,7 +3,7 @@
    Progress, settings and device-made cards live in this browser's localStorage. */
 'use strict';
 
-const APP_VERSION = '1.2.0';
+const APP_VERSION = '1.3.0';
 const IV = [0, 1, 3, 7, 16, 35, 75, 150]; // days for each box; box 0 = learning (due again today)
 const MAX_BOX = IV.length - 1;
 const COLORS = ['yellow', 'green', 'pink', 'blue', 'orange', 'lavender'];
@@ -135,16 +135,17 @@ function topicsOf(deckId) {
 }
 // Each topic splits into definition / "state" cards and everything else (standard answers, formulas).
 // Repo cards say which with "kind"; cards made on the phone are sorted by how the question starts.
-const PARTS = { def: 'Definitions', gen: 'Standard answers & formulas' };
-const PART_SUB = { def: 'Define, state, what is meant by', gen: 'Explain, describe, formulas, calculations' };
+const PARTS = { def: 'Definitions', gen: 'Standard answers & formulas', circle: 'Circle link (shadow)' };
+const PART_SUB = { def: 'Define, state, what is meant by', gen: 'Explain, describe, formulas, calculations', circle: 'SHM as the shadow of circular motion' };
 function partOf(card) {
   if (card.kind === 'definition') return 'def';
   if (card.kind === 'general') return 'gen';
+  if (card.kind === 'circle') return 'circle';
   return /^\s*(define|state\b|what is meant by)/i.test(String(card.front || '')) ? 'def' : 'gen';
 }
 function partsOf(deckId, topic) {
   const has = new Set(allCards().filter(c => inScope(c, deckId, topic)).map(partOf));
-  return ['def', 'gen'].filter(p => has.has(p));
+  return ['def', 'gen', 'circle'].filter(p => has.has(p));
 }
 function inScope(card, deckId, topic, part) {
   return (!deckId || card.deck === deckId) && (!topic || topicOf(card) === topic) && (!part || partOf(card) === part);
@@ -666,7 +667,7 @@ function viewStudy() {
   const sess = S.session;
   if (!sess) { S.view = 'today'; return viewToday(); }
   const deck = sess.deckId ? deckById(sess.deckId) : null;
-  const title = sess.topic ? sess.topic + (sess.part ? ' · ' + (sess.part === 'def' ? 'Definitions' : 'Standard answers') : '') : (deck ? deck.name : 'All decks');
+  const title = sess.topic ? sess.topic + (sess.part ? ' · ' + (sess.part === 'def' ? 'Definitions' : sess.part === 'circle' ? 'Circle link' : 'Standard answers') : '') : (deck ? deck.name : 'All decks');
   const pct = sess.total ? Math.round((sess.done / sess.total) * 100) : 100;
   const top = `
     <div class="study-top">
